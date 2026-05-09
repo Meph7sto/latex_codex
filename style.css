@@ -1,0 +1,51 @@
+:root {
+  color-scheme: dark;
+  --paper: #f5efe3;
+  --paper-muted: #ded3c0;
+  --ink: #1c1b19;
+  --ink-muted: #6d655a;
+  --graphite: #252525;
+  --graphite-soft: #33312d;
+  --graphite-faint: #46423b;
+  --brass: #c79a45;
+  --brass-strong: #e2b85f;
+  --vermilion: #d54e3f;
+  --cyanotype: #4f9fb6;
+  --sage: #95a36f;
+  --line: rgba(245, 239, 227, 0.18);
+  --line-dark: rgba(28, 27, 25, 0.14);
+  --shadow: 0 18px 55px rgba(0, 0, 0, 0.28);
+  --mono: "Cascadia Code", "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+  --serif: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+  --sans: "Aptos", "Segoe UI", Tahoma, sans-serif;
+  --radius: 8px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#app {
+  min-height: 100%;
+  margin: 0;
+}
+
+body {
+  background:
+    linear-gradient(90deg, rgba(255, 255, 255, 0.035) 1px, transparent 1px) 0 0 / 28px 28px,
+    linear-gradient(0deg, rgba(255, 255, 255, 0.027) 1px, transparent 1px) 0 0 / 28px 28px,
+    radial-gradient(circle at 16% 10%, rgba(199, 154, 69, 0.22), transparent 28rem),
+    radial-gradient(circle at 86% 8%, rgba(79, 159, 182, 0.18), transparent 31rem),
+    #1c1b19;
+  color: var(--paper);
+  font-family: var(--sans);
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}

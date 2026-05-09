@@ -1,0 +1,7 @@
+backend/.runtime/
+backend/.pytest_cache/
+backend/pytest-cache-files-*/
+backend/**/__pycache__/
+backend/**/*.pyc
+frontend/node_modules/
+frontend/dist/
